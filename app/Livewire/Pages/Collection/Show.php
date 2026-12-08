@@ -75,7 +75,6 @@ class Show extends Component
 
     private function closeRemoveCollectedModal(string $uuid): void
     {
-        // @phpstan-ignore method.nonObject
         $this->modal("remove-collected:{$uuid}")->close();
     }
 }
